@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_H220260935_fen",
+"voice": "kokoro:af_heart",
+"text": "Digital twins are digital replicas of assets or activities using modeling and sensors to create digital representations. <break time=\"0.8s\" /> Digital twins are not new, engineering teams in various industries have used 3D renderings of computer aided design models, asset models, and process simulations for years. <break time=\"0.8s\" /> However, faster wireless networks and the resulting availability of real time data enable much more detailed and dynamic digital representations. <break time=\"0.8s\" /> When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin. <break time=\"0.8s\" /> The digital twin becomes a real time accurate copy of a physical objects properties and states. <break time=\"0.8s\" /> For instance, digital twins of physical assets such as power generation turbines, jet engines, and train engines are becoming common when the assets are very valuable and when downtime would be very costly."
+},
+{
+"out": "mogo_H220260935_cen",
+"voice": "kokoro:af_heart",
+"text": "Digital twins are digital replicas of assets or activities. <break time=\"0.8s\" /> Using modeling and sensors. <break time=\"0.8s\" /> To create digital representations. <break time=\"0.8s\" /> Digital twins are not new. <break time=\"0.8s\" /> Engineering teams in various industries have used. <break time=\"0.8s\" /> 3D renderings of computer aided design models. <break time=\"0.8s\" /> Asset models, and process simulations. <break time=\"0.8s\" /> For years. <break time=\"0.8s\" /> However. <break time=\"0.8s\" /> Faster wireless networks. <break time=\"0.8s\" /> And the resulting availability of real time data. <break time=\"0.8s\" /> Enable much more detailed and dynamic digital representations. <break time=\"0.8s\" /> When sensors collect data from a connected device. <break time=\"0.8s\" /> The sensor data can be used. <break time=\"0.8s\" /> To continuously update the digital twin. <break time=\"0.8s\" /> The digital twin becomes. <break time=\"0.8s\" /> A real time accurate copy of a physical objects properties and states. <break time=\"0.8s\" /> For instance. <break time=\"0.8s\" /> Digital twins of physical assets. <break time=\"0.8s\" /> Such as power generation turbines, jet engines, and train engines. <break time=\"0.8s\" /> Are becoming common. <break time=\"0.8s\" /> When the assets are very valuable. <break time=\"0.8s\" /> And when downtime would be very costly."
+},
+{
+"out": "mogo_H220260935_ckr",
+"voice": "melo:KR",
+"text": "디지털 트윈은 자산이나 활동의 디지털 복제본이다. <break time=\"0.8s\" /> 그것은 모델링과 센서를 사용한다. <break time=\"0.8s\" /> 디지털 표현물을 만들어 내기 위해. <break time=\"0.8s\" /> 디지털 트윈은 새로운 것이 아니다. <break time=\"0.8s\" /> 여러 산업의 공학 팀들은 사용해 왔다. <break time=\"0.8s\" /> 컴퓨터 지원 설계 CAD 모델의 3D 렌더링을. <break time=\"0.8s\" /> 그리고 자산 모델과 공정 시뮬레이션의 3D 렌더링을. <break time=\"0.8s\" /> 수년 동안. <break time=\"0.8s\" /> 하지만. <break time=\"0.8s\" /> 더 빠른 무선 네트워크와. <break time=\"0.8s\" /> 그 결과로 생긴 실시간 데이터의 이용 가능성은. <break time=\"0.8s\" /> 훨씬 더 상세하고 역동적인 디지털 표현물을 가능하게 한다. <break time=\"0.8s\" /> 센서가 연결된 장치에서 데이터를 수집하면. <break time=\"0.8s\" /> 그 센서 데이터는 사용될 수 있다. <break time=\"0.8s\" /> 디지털 트윈을 계속해서 갱신하는 데. <break time=\"0.8s\" /> 그 디지털 트윈은 된다. <break time=\"0.8s\" /> 물리적 사물의 속성과 상태를 실시간으로 정확하게 담은 복제본이. <break time=\"0.8s\" /> 예를 들어. <break time=\"0.8s\" /> 물리적 자산의 디지털 트윈은. <break time=\"0.8s\" /> 즉 발전 터빈, 제트 엔진, 기차 엔진과 같은 자산의 디지털 트윈은. <break time=\"0.8s\" /> 흔해지고 있다. <break time=\"0.8s\" /> 그 자산이 매우 가치 있을 때. <break time=\"0.8s\" /> 그리고 가동 중단이 매우 큰 손실을 부를 때."
+}
+]
+}

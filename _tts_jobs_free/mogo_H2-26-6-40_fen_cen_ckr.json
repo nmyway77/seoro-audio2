@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_H2-26-6-40_fen",
+"voice": "kokoro:af_heart",
+"text": "The brain needs to create a model of a constant pulse, a schema, so that we know when the musicians are not conforming to it. <break time=\"0.8s\" /> This is similar to variations of a melody, We need to have a mental representation of what the melody is in order to know and appreciate when the musician is taking liberties with it. <break time=\"0.8s\" /> Metrical extraction, knowing what the pulse is and when we expect it to occur, is a crucial part of musical emotion. <break time=\"0.8s\" /> Music communicates to us emotionally through systematic violations of expectations. <break time=\"0.8s\" /> These violations can occur in any domain, the domain of pitch, rhythm, tempo, and so on, but occur they must. <break time=\"0.8s\" /> Music is organized sound, but the organization has to involve some element of the unexpected or it is emotionally flat and robotic. <break time=\"0.8s\" /> Too much organization may technically still be music, but it would be music that no one wants to listen to."
+},
+{
+"out": "mogo_H2-26-6-40_cen",
+"voice": "kokoro:af_heart",
+"text": "The brain needs to create a model of a constant pulse. <break time=\"0.8s\" /> , a schema. <break time=\"0.8s\" /> So that we know. <break time=\"0.8s\" /> When the musicians are not conforming to it. <break time=\"0.8s\" /> This is similar to variations of a melody. <break time=\"0.8s\" /> We need to have a mental representation. <break time=\"0.8s\" /> Of what the melody is. <break time=\"0.8s\" /> In order to know and appreciate. <break time=\"0.8s\" /> When the musician is taking liberties with it. <break time=\"0.8s\" /> Metrical extraction. <break time=\"0.8s\" /> Knowing what the pulse is and when we expect it to occur. <break time=\"0.8s\" /> Is a crucial part of musical emotion. <break time=\"0.8s\" /> Music communicates to us emotionally. <break time=\"0.8s\" /> Through systematic violations of expectations. <break time=\"0.8s\" /> These violations can occur in any domain. <break time=\"0.8s\" /> , the domain of pitch, rhythm, tempo, and so on. <break time=\"0.8s\" /> But occur they must. <break time=\"0.8s\" /> Music is organized sound. <break time=\"0.8s\" /> But the organization has to involve. <break time=\"0.8s\" /> Some element of the unexpected. <break time=\"0.8s\" /> Or it is emotionally flat and robotic. <break time=\"0.8s\" /> Too much organization may technically still be music. <break time=\"0.8s\" /> But it would be music that no one wants to listen to."
+},
+{
+"out": "mogo_H2-26-6-40_ckr",
+"voice": "melo:KR",
+"text": "뇌는 일정한 박의 모형을 만들어야 한다. <break time=\"0.8s\" /> 즉 도식을. <break time=\"0.8s\" /> 그래야 우리는 안다. <break time=\"0.8s\" /> 음악가들이 그것을 따르지 않을 때를. <break time=\"0.8s\" /> 이것은 멜로디의 변주와 비슷하다. <break time=\"0.8s\" /> 우리는 심적 표상을 가지고 있어야 한다. <break time=\"0.8s\" /> 그 멜로디가 무엇인지에 대한 표상을. <break time=\"0.8s\" /> 알고 음미하기 위해. <break time=\"0.8s\" /> 음악가가 그것을 마음대로 변형할 때를. <break time=\"0.8s\" /> 운율 추출은. <break time=\"0.8s\" /> 즉 박이 무엇인지, 그리고 우리가 그것이 언제 일어날 것으로 기대하는지를 아는 것은. <break time=\"0.8s\" /> 음악적 정서의 결정적인 부분이다. <break time=\"0.8s\" /> 음악은 우리에게 정서적으로 전달한다. <break time=\"0.8s\" /> 기대에 대한 체계적인 위반을 통해. <break time=\"0.8s\" /> 이러한 위반은 어떤 영역에서도 일어날 수 있다. <break time=\"0.8s\" /> 즉 음높이, 리듬, 빠르기 등의 영역에서. <break time=\"0.8s\" /> 하지만 그것들은 반드시 일어나야 한다. <break time=\"0.8s\" /> 음악은 조직된 소리이다. <break time=\"0.8s\" /> 하지만 그 조직은 반드시 포함해야 한다. <break time=\"0.8s\" /> 예상치 못한 어떤 요소를. <break time=\"0.8s\" /> 그렇지 않으면 그것은 정서적으로 밋밋하고 기계적이다. <break time=\"0.8s\" /> 너무 많은 조직은 기술적으로는 여전히 음악일 수 있다. <break time=\"0.8s\" /> 하지만 그것은 아무도 듣고 싶어 하지 않는 음악일 것이다."
+}
+]
+}
