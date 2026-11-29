@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_mock_2025_3_22_fen",
+"voice": "kokoro:af_heart",
+"text": "The science we learn in grade school is a collection of certainties about the natural world, the earth goes around the sun, DNA carries the information of an organism, and so on. <break time=\"0.8s\" /> Only when you start to learn the practice of science do you realize that each of these facts was hard won through a succession of logical inferences based upon many observations or experiments. <break time=\"0.8s\" /> The process of science is less about collecting pieces of knowledge than it is about reducing the uncertainties in what we know. <break time=\"0.8s\" /> Our uncertainties can be greater or lesser for any given piece of knowledge depending upon where we are in that process. <break time=\"0.8s\" /> Today we are quite certain of how an apple will fall from a tree, but our understanding of the turbulent fluid flow remains a work in progress after more than a century of effort."
+},
+{
+"out": "mogo_mock_2025_3_22_cen",
+"voice": "kokoro:af_heart",
+"text": "The science we learn in grade school. <break time=\"0.8s\" /> Is a collection of certainties about the natural world. <break time=\"0.8s\" /> , the earth goes around the sun. <break time=\"0.8s\" /> DNA carries the information of an organism. <break time=\"0.8s\" /> And so on. <break time=\"0.8s\" /> Only when you start to learn the practice of science. <break time=\"0.8s\" /> Do you realize. <break time=\"0.8s\" /> That each of these facts was hard won. <break time=\"0.8s\" /> Through a succession of logical inferences based upon many observations or experiments. <break time=\"0.8s\" /> The process of science is less about collecting pieces of knowledge. <break time=\"0.8s\" /> Than it is about reducing the uncertainties in what we know. <break time=\"0.8s\" /> Our uncertainties can be greater or lesser. <break time=\"0.8s\" /> For any given piece of knowledge. <break time=\"0.8s\" /> Depending upon where we are in that process. <break time=\"0.8s\" /> Today we are quite certain. <break time=\"0.8s\" /> Of how an apple will fall from a tree. <break time=\"0.8s\" /> But our understanding of the turbulent fluid flow. <break time=\"0.8s\" /> Remains a work in progress. <break time=\"0.8s\" /> After more than a century of effort."
+},
+{
+"out": "mogo_mock_2025_3_22_ckr",
+"voice": "melo:KR",
+"text": "우리가 초등학교에서 배우는 과학은. <break time=\"0.8s\" /> 자연 세계에 대한 확실한 사실들의 모음이다. <break time=\"0.8s\" /> 즉 지구는 태양 주위를 돌고. <break time=\"0.8s\" /> DNA는 생물체의 정보를 담고 있다. <break time=\"0.8s\" /> 그리고 그런 식이다. <break time=\"0.8s\" /> 여러분이 과학의 실제 활동을 배우기 시작할 때에야 비로소. <break time=\"0.8s\" /> 여러분은 깨닫게 된다. <break time=\"0.8s\" /> 이 사실들 각각이 힘겹게 얻어진 것임을. <break time=\"0.8s\" /> 수많은 관찰이나 실험에 근거한 논리적 추론의 연속을 통해. <break time=\"0.8s\" /> 과학의 과정은 지식 조각들을 모으는 것에 관한 것이라기보다는. <break time=\"0.8s\" /> 그것은 우리가 아는 것 안에 있는 불확실성들을 줄여 나가는 것에 관한 것이다. <break time=\"0.8s\" /> 우리의 불확실성은 더 크거나 더 작을 수 있다. <break time=\"0.8s\" /> 주어진 어떤 지식에 대해서든. <break time=\"0.8s\" /> 그 과정에서 우리가 어디에 있느냐에 따라. <break time=\"0.8s\" /> 오늘날 우리는 꽤 확신한다. <break time=\"0.8s\" /> 사과가 나무에서 어떻게 떨어질지를. <break time=\"0.8s\" /> 하지만 난류 유체 흐름에 대한 우리의 이해는. <break time=\"0.8s\" /> 여전히 진행 중인 작업으로 남아 있다. <break time=\"0.8s\" /> 한 세기가 넘는 노력 후에도."
+}
+]
+}

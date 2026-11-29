@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_H120251035_fen",
+"voice": "kokoro:af_heart",
+"text": "Social media serves as an important context to facilitate autobiographical remembering. <break time=\"0.8s\" /> Personal events posted on social media platforms are better remembered and less forgotten than those not posted, independent of the characteristics of the events. <break time=\"0.8s\" /> This may be because sharing memories online allows individuals to rehearse and make sense of what happened, thus facilitating long term memory retention. <break time=\"0.8s\" /> Online feedback such as comments and likes as well as technological features such as algorithms and periodic reminders can further serve as memory cues for the posted event details. <break time=\"0.8s\" /> As a result, event details shared on social media are likely stabilized and remembered over time, whereas those not shared may become inaccessible or forgotten."
+},
+{
+"out": "mogo_H120251035_cen",
+"voice": "kokoro:af_heart",
+"text": "Social media serves as an important context. <break time=\"0.8s\" /> To facilitate autobiographical remembering. <break time=\"0.8s\" /> Personal events posted on social media platforms. <break time=\"0.8s\" /> Are better remembered and less forgotten. <break time=\"0.8s\" /> Than those not posted. <break time=\"0.8s\" /> Independent of the characteristics of the events. <break time=\"0.8s\" /> This may be because sharing memories online. <break time=\"0.8s\" /> Allows individuals to rehearse and make sense of what happened. <break time=\"0.8s\" /> Thus facilitating long term memory retention. <break time=\"0.8s\" /> Online feedback such as comments and likes. <break time=\"0.8s\" /> As well as technological features such as algorithms and periodic reminders. <break time=\"0.8s\" /> Can further serve as memory cues for the posted event details. <break time=\"0.8s\" /> As a result. <break time=\"0.8s\" /> Event details shared on social media. <break time=\"0.8s\" /> Are likely stabilized and remembered over time. <break time=\"0.8s\" /> Whereas those not shared. <break time=\"0.8s\" /> May become inaccessible or forgotten."
+},
+{
+"out": "mogo_H120251035_ckr",
+"voice": "melo:KR",
+"text": "소셜 미디어는 중요한 환경 역할을 한다. <break time=\"0.8s\" /> 자서전적 기억하기를 촉진하는 환경 역할을. <break time=\"0.8s\" /> 소셜 미디어 플랫폼에 올린 개인적 사건들은. <break time=\"0.8s\" /> 더 잘 기억되고 덜 잊힌다. <break time=\"0.8s\" /> 올리지 않은 것들보다. <break time=\"0.8s\" /> 사건의 특성과 무관하게. <break time=\"0.8s\" /> 이는 아마도 기억을 온라인에 공유하는 것이. <break time=\"0.8s\" /> 개인으로 하여금 일어난 일을 되새기고 이해하게 해 주기 때문일 것이다. <break time=\"0.8s\" /> 그리하여 장기 기억 보존을 촉진하기 때문이다. <break time=\"0.8s\" /> 댓글과 좋아요 같은 온라인 피드백은. <break time=\"0.8s\" /> 알고리즘과 주기적 알림 같은 기술적 기능과 더불어. <break time=\"0.8s\" /> 올린 사건의 세부 내용에 대한 기억 단서 역할을 더욱 할 수 있다. <break time=\"0.8s\" /> 그 결과. <break time=\"0.8s\" /> 소셜 미디어에 공유된 사건의 세부 내용은. <break time=\"0.8s\" /> 시간이 지나도 아마 안정되어 기억된다. <break time=\"0.8s\" /> 반면 공유되지 않은 것들은. <break time=\"0.8s\" /> 꺼낼 수 없게 되거나 잊힐 수 있다."
+}
+]
+}
