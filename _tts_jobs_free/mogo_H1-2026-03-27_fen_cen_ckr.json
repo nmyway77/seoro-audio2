@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_H1-2026-03-27_fen",
+"voice": "kokoro:af_heart",
+"text": "Green Parking Pass. <break time=\"0.8s\" /> If you are looking for a convenient parking option in our city, check out the Green Parking Pass. <break time=\"0.8s\" /> You can park safely and save money while using the pass in the city. <break time=\"0.8s\" /> Where to Use, All public parking lots in the city. <break time=\"0.8s\" /> When to Use, April 1st to June 30th, 2026. <break time=\"0.8s\" /> Purchase Details. <break time=\"0.8s\" /> The pass can be purchased online or at the city public parking offices. <break time=\"0.8s\" /> Each person can purchase only one pass."
+},
+{
+"out": "mogo_H1-2026-03-27_cen",
+"voice": "kokoro:af_heart",
+"text": "Green Parking Pass. <break time=\"0.8s\" /> If you are looking for a convenient parking option in our city. <break time=\"0.8s\" /> Check out the Green Parking Pass. <break time=\"0.8s\" /> You can park safely and save money. <break time=\"0.8s\" /> While using the pass in the city. <break time=\"0.8s\" /> Where to Use. <break time=\"0.8s\" /> All public parking lots in the city. <break time=\"0.8s\" /> When to Use. <break time=\"0.8s\" /> April 1st to June 30th, 2026. <break time=\"0.8s\" /> Purchase Details. <break time=\"0.8s\" /> The pass can be purchased. <break time=\"0.8s\" /> Online or at the city public parking offices. <break time=\"0.8s\" /> Each person can purchase only one pass."
+},
+{
+"out": "mogo_H1-2026-03-27_ckr",
+"voice": "melo:KR",
+"text": "Green Parking Pass라는 주차 이용권. <break time=\"0.8s\" /> 우리 시에서 편리한 주차 방법을 찾고 있다면. <break time=\"0.8s\" /> Green Parking Pass를 확인해 보라. <break time=\"0.8s\" /> 여러분은 안전하게 주차하고 돈을 절약할 수 있다. <break time=\"0.8s\" /> 시내에서 그 이용권을 사용하는 동안. <break time=\"0.8s\" /> 어디에서 사용하는가. <break time=\"0.8s\" /> 시에 있는 모든 공영 주차장에서. <break time=\"0.8s\" /> 언제 사용하는가. <break time=\"0.8s\" /> 2026년 4월 1일부터 6월 30일까지. <break time=\"0.8s\" /> 구매에 관한 세부 사항. <break time=\"0.8s\" /> 이용권은 구매될 수 있다. <break time=\"0.8s\" /> 온라인으로 또는 시 공영 주차장 사무소에서. <break time=\"0.8s\" /> 각 사람은 이용권을 하나만 구매할 수 있다."
+}
+]
+}
