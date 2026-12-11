@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_mock_2026_3_28_g2_fen",
+"voice": "kokoro:af_heart",
+"text": "Library of Things. <break time=\"0.8s\" /> Use the Library of Things and borrow what you need from our community center. <break time=\"0.8s\" /> How It Works. <break time=\"0.8s\" /> To use this service, download the Library of Things app and log in. <break time=\"0.8s\" /> Check out and reserve what you need in the app, Online reservation only. <break time=\"0.8s\" /> Pick up your item from Monday to Sunday. <break time=\"0.8s\" /> Return it in good condition for your neighbors. <break time=\"0.8s\" /> Available Items, Household tools and camping gear. <break time=\"0.8s\" /> Borrowing Period, Items can be borrowed for up to 7 days, with one possible extension. <break time=\"0.8s\" /> Fee, It is free. <break time=\"0.8s\" /> Only if returned late, a late fee of $2 will be charged daily."
+},
+{
+"out": "mogo_mock_2026_3_28_g2_cen",
+"voice": "kokoro:af_heart",
+"text": "Library of Things. <break time=\"0.8s\" /> Use the Library of Things. <break time=\"0.8s\" /> And borrow what you need. <break time=\"0.8s\" /> From our community center. <break time=\"0.8s\" /> How It Works. <break time=\"0.8s\" /> To use this service. <break time=\"0.8s\" /> Download the Library of Things app. <break time=\"0.8s\" /> And log in. <break time=\"0.8s\" /> Check out and reserve what you need. <break time=\"0.8s\" /> In the app. <break time=\"0.8s\" /> Online reservation only. <break time=\"0.8s\" /> Pick up your item. <break time=\"0.8s\" /> From Monday to Sunday. <break time=\"0.8s\" /> Return it in good condition. <break time=\"0.8s\" /> For your neighbors. <break time=\"0.8s\" /> Available Items. <break time=\"0.8s\" /> Household tools and camping gear. <break time=\"0.8s\" /> Borrowing Period. <break time=\"0.8s\" /> Items can be borrowed. <break time=\"0.8s\" /> For up to 7 days. <break time=\"0.8s\" /> With one possible extension. <break time=\"0.8s\" /> Fee, It is free. <break time=\"0.8s\" /> Only if returned late. <break time=\"0.8s\" /> A late fee of $2. <break time=\"0.8s\" /> Will be charged daily."
+},
+{
+"out": "mogo_mock_2026_3_28_g2_ckr",
+"voice": "melo:KR",
+"text": "물건 도서관. <break time=\"0.8s\" /> 물건 도서관 Library of Things 을 이용한다. <break time=\"0.8s\" /> 그리고 필요한 것을 빌린다. <break time=\"0.8s\" /> 우리 지역 주민 센터에서. <break time=\"0.8s\" /> 그것이 운영되는 방식, 곧 이용 방법. <break time=\"0.8s\" /> 이 서비스를 이용하려면. <break time=\"0.8s\" /> Library of Things 앱을 내려받는다. <break time=\"0.8s\" /> 그리고 로그인한다. <break time=\"0.8s\" /> 필요한 것을 살펴보고 예약한다. <break time=\"0.8s\" /> 앱에서. <break time=\"0.8s\" /> 온라인 예약만 가능하다. <break time=\"0.8s\" /> 자신의 물품을 찾아간다. <break time=\"0.8s\" /> 월요일부터 일요일까지. <break time=\"0.8s\" /> 그것을 좋은 상태로 반납한다. <break time=\"0.8s\" /> 이웃들을 위해. <break time=\"0.8s\" /> 대여 가능 물품은 다음과 같다. <break time=\"0.8s\" /> 가정용 공구와 캠핑 장비이다. <break time=\"0.8s\" /> 대여 기간은 다음과 같다. <break time=\"0.8s\" /> 물품은 빌릴 수 있다. <break time=\"0.8s\" /> 최대 7일까지. <break time=\"0.8s\" /> 그리고 한 번 연장이 가능하다. <break time=\"0.8s\" /> 요금은 무료이다. <break time=\"0.8s\" /> 늦게 반납할 경우에만. <break time=\"0.8s\" /> 2달러의 연체료가. <break time=\"0.8s\" /> 매일 부과된다."
+}
+]
+}

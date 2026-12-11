@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_mock_2026_3_24_g2_fen",
+"voice": "kokoro:af_heart",
+"text": "Rooms have their own sound because they impose their own characteristics on audio signals contained within them. <break time=\"0.8s\" /> Sound such as music coming from headphones will sound the same everywhere. <break time=\"0.8s\" /> No matter what acoustical environment we are in, the headphones sound the same. <break time=\"0.8s\" /> That is because the room is not part of that playback signal path. <break time=\"0.8s\" /> But sound such as music from a loudspeaker will sound different in every acoustical environment. <break time=\"0.8s\" /> Every room where you set up the loudspeaker will cause the sound you hear to be different, sometimes dramatically different, that is because the room is now part of the signal path. <break time=\"0.8s\" /> Also, in the same room, the loudspeaker will sound different when it is placed in different locations in the room and it will sound different as you move around the room."
+},
+{
+"out": "mogo_mock_2026_3_24_g2_cen",
+"voice": "kokoro:af_heart",
+"text": "Rooms have their own sound. <break time=\"0.8s\" /> Because they impose their own characteristics. <break time=\"0.8s\" /> On audio signals contained within them. <break time=\"0.8s\" /> Sound such as music coming from headphones. <break time=\"0.8s\" /> Will sound the same everywhere. <break time=\"0.8s\" /> No matter what acoustical environment we are in. <break time=\"0.8s\" /> The headphones sound the same. <break time=\"0.8s\" /> That is because the room is not part of that playback signal path. <break time=\"0.8s\" /> But sound such as music from a loudspeaker. <break time=\"0.8s\" /> Will sound different. <break time=\"0.8s\" /> In every acoustical environment. <break time=\"0.8s\" /> Every room where you set up the loudspeaker. <break time=\"0.8s\" /> Will cause the sound you hear to be different. <break time=\"0.8s\" /> , sometimes dramatically different. <break time=\"0.8s\" /> That is because the room is now part of the signal path. <break time=\"0.8s\" /> Also, in the same room. <break time=\"0.8s\" /> The loudspeaker will sound different. <break time=\"0.8s\" /> When it is placed in different locations in the room. <break time=\"0.8s\" /> And it will sound different. <break time=\"0.8s\" /> As you move around the room."
+},
+{
+"out": "mogo_mock_2026_3_24_g2_ckr",
+"voice": "melo:KR",
+"text": "방은 저마다 고유한 소리를 가지고 있다. <break time=\"0.8s\" /> 왜냐하면 방들이 자기만의 특성을 부여하기 때문이다. <break time=\"0.8s\" /> 방들 안에 담긴 오디오 신호에. <break time=\"0.8s\" /> 헤드폰에서 나오는 음악과 같은 소리는. <break time=\"0.8s\" /> 어디에서나 똑같이 들릴 것이다. <break time=\"0.8s\" /> 우리가 어떤 음향 환경에 있든지. <break time=\"0.8s\" /> 헤드폰은 똑같이 들린다. <break time=\"0.8s\" /> 그것은 방이 그 재생 신호 경로의 일부가 아니기 때문이다. <break time=\"0.8s\" /> 그러나 스피커에서 나오는 음악과 같은 소리는. <break time=\"0.8s\" /> 다르게 들릴 것이다. <break time=\"0.8s\" /> 음향 환경마다. <break time=\"0.8s\" /> 여러분이 스피커를 설치하는 모든 방은. <break time=\"0.8s\" /> 여러분이 듣는 소리를 달라지게 할 것이다. <break time=\"0.8s\" /> 때로는 극적으로 달라지게 할 것이다. <break time=\"0.8s\" /> 그것은 방이 이제 신호 경로의 일부이기 때문이다. <break time=\"0.8s\" /> 또한 같은 방 안에서도. <break time=\"0.8s\" /> 스피커는 다르게 들릴 것이다. <break time=\"0.8s\" /> 스피커가 방 안의 서로 다른 위치에 놓일 때. <break time=\"0.8s\" /> 그리고 스피커는 다르게 들릴 것이다. <break time=\"0.8s\" /> 여러분이 방 안을 돌아다닐 때."
+}
+]
+}
