@@ -1,0 +1,19 @@
+{
+"items": [
+{
+"out": "mogo_H320260327_fen",
+"voice": "kokoro:af_heart",
+"text": "River Breeze Campsite. <break time=\"0.8s\" /> Operating Hours. <break time=\"0.8s\" /> Picnic Area, 11, 00 a, m, 10, 00 p, m. <break time=\"0.8s\" /> Tent Area, 11, 00 a, m, 10, 00 a, m, next day. <break time=\"0.8s\" /> Fees. <break time=\"0.8s\" /> Picnic Area. <break time=\"0.8s\" /> Ages 8 and Up, $4 per person. <break time=\"0.8s\" /> Ages 7 and Under, Free. <break time=\"0.8s\" /> Tent Area. <break time=\"0.8s\" /> Tent Site, $15 per night no tent provided. <break time=\"0.8s\" /> Tent Rental, $20 per night. <break time=\"0.8s\" /> Guidelines. <break time=\"0.8s\" /> Only guests with a valid admission ticket may enter. <break time=\"0.8s\" /> Campsite lights are turned off at 10, 00 p, m, and guests should keep the noise down. <break time=\"0.8s\" /> For safety, the following is not allowed. <break time=\"0.8s\" /> Fireworks. <break time=\"0.8s\" /> Flying drones over the campsite."
+},
+{
+"out": "mogo_H320260327_cen",
+"voice": "kokoro:af_heart",
+"text": "River Breeze Campsite. <break time=\"0.8s\" /> Operating Hours. <break time=\"0.8s\" /> Picnic Area, 11, 00 a, m, 10, 00 p, m. <break time=\"0.8s\" /> Tent Area, 11, 00 a, m, 10, 00 a, m, next day. <break time=\"0.8s\" /> Fees. <break time=\"0.8s\" /> Picnic Area. <break time=\"0.8s\" /> Ages 8 and Up. <break time=\"0.8s\" /> $4 per person. <break time=\"0.8s\" /> Ages 7 and Under, Free. <break time=\"0.8s\" /> Tent Area. <break time=\"0.8s\" /> Tent Site, $15 per night. <break time=\"0.8s\" /> No tent provided. <break time=\"0.8s\" /> Tent Rental, $20 per night. <break time=\"0.8s\" /> Guidelines. <break time=\"0.8s\" /> Only guests with a valid admission ticket. <break time=\"0.8s\" /> May enter. <break time=\"0.8s\" /> Campsite lights are turned off. <break time=\"0.8s\" /> At 10, 00 p, m. <break time=\"0.8s\" /> And guests should keep the noise down. <break time=\"0.8s\" /> For safety. <break time=\"0.8s\" /> The following is not allowed. <break time=\"0.8s\" /> Fireworks. <break time=\"0.8s\" /> Flying drones. <break time=\"0.8s\" /> Over the campsite."
+},
+{
+"out": "mogo_H320260327_ckr",
+"voice": "melo:KR",
+"text": "River Breeze라는 이름의 캠프장. <break time=\"0.8s\" /> 캠프장의 운영 시간. <break time=\"0.8s\" /> 피크닉 구역은 오전 11시부터 오후 10시까지이다. <break time=\"0.8s\" /> 텐트 구역은 오전 11시부터 다음 날 오전 10시까지이다. <break time=\"0.8s\" /> 구역별 요금에 대하여. <break time=\"0.8s\" /> 피크닉 구역의 요금. <break time=\"0.8s\" /> 8세 이상의 사람은. <break time=\"0.8s\" /> 1인당 4달러를 낸다. <break time=\"0.8s\" /> 7세 이하의 사람은 요금이 무료이다. <break time=\"0.8s\" /> 텐트 구역의 요금. <break time=\"0.8s\" /> 텐트 자리는 1박당 15달러이다. <break time=\"0.8s\" /> 텐트는 제공되지 않는다. <break time=\"0.8s\" /> 텐트 대여는 1박당 20달러이다. <break time=\"0.8s\" /> 지켜야 할 지침. <break time=\"0.8s\" /> 유효한 입장권을 가진 손님만이. <break time=\"0.8s\" /> 들어올 수 있다. <break time=\"0.8s\" /> 캠프장 조명은 꺼진다. <break time=\"0.8s\" /> 오후 10시에. <break time=\"0.8s\" /> 그리고 손님들은 소음을 줄여야 한다. <break time=\"0.8s\" /> 안전을 위해. <break time=\"0.8s\" /> 다음은 허용되지 않는다. <break time=\"0.8s\" /> 불꽃놀이를 하는 것. <break time=\"0.8s\" /> 드론을 날리는 것. <break time=\"0.8s\" /> 캠프장 상공에서."
+}
+]
+}
