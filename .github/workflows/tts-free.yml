@@ -29,7 +29,9 @@ jobs:
           pip install -q 'onnxruntime>=1.29' 'kokoro-onnx>=0.6.1' soundfile numpy
           python -c "import onnxruntime as o;v=tuple(map(int,o.__version__.split('.')[:2]));print('onnxruntime',o.__version__);assert v>=(1,29),'onnxruntime 1.29 이상 필요'"
           if grep -q -e 'ksaI0TCD9BstzEzlxj4q' -e 'melo:KR' _tts_jobs_free/*.json; then
-            pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            # 2026-12-17: 버전을 정하지 않았더니 새 torch에서 MeloTTS가 'torch.jit has no attribute script'로 실패 → 되던 버전대로 고정
+            pip install -q 'torch<2.16' 'torchaudio<2.12' --index-url https://download.pytorch.org/whl/cpu
+            python -c "import torch,torchaudio;print('torch',torch.__version__,'torchaudio',torchaudio.__version__);assert hasattr(torch.jit,'script'),'torch.jit.script 없음 — torch 버전 확인'"
             pip install -q git+https://github.com/myshell-ai/MeloTTS.git
             python -m unidic download
           fi
